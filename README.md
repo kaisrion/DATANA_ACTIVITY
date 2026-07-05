@@ -1,2 +1,2 @@
 # DATANA_ACTIVITY
-Python data analysis 
+Python data analysis (Numpy, Pandas, Matplotlib)
